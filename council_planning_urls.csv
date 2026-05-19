@@ -1,0 +1,257 @@
+council_name,region,url,platform
+Barking and Dagenham,London,https://paplan.lbbd.gov.uk/online-applications/search.do?action=advanced,Idox
+Barnet,London,https://publicaccess.barnet.gov.uk/online-applications/search.do?action=advanced,Idox
+Bexley,London,http://pa.bexley.gov.uk/online-applications/search.do?action=advanced,Idox
+Brent,London,https://pa.brent.gov.uk/online-applications/search.do?action=advanced&searchType=Application,Idox
+Bromley,London,https://searchapplications.bromley.gov.uk/online-applications/search.do?action=advanced,Idox
+Camden,London,https://planningrecords.camden.gov.uk/Northgate/PlanningExplorer/GeneralSearch.aspx,Northgate
+City of London,London,http://www.planning2.cityoflondon.gov.uk/online-applications/search.do?action=advanced,Idox
+Croydon,London,http://publicaccess2.croydon.gov.uk/online-applications/search.do?action=advanced,Idox
+Ealing,London,https://pam.ealing.gov.uk/online-applications/search.do?action=advanced,Idox
+Enfield,London,https://planningandbuildingcontrol.enfield.gov.uk/online-applications/search.do?action=advanced,Idox
+Greenwich,London,https://planning.royalgreenwich.gov.uk/online-applications/search.do?action=advanced,Idox
+Hackney,London,https://developmentandhousing.hackney.gov.uk/planning/index.html?fa=search,Bespoke
+Hammersmith and Fulham,London,http://public-access.lbhf.gov.uk/online-applications/search.do?action=advanced,Idox
+Haringey,London,http://www.planningservices.haringey.gov.uk/portal/servlets/ApplicationSearchServlet,Bespoke
+Harrow,London,http://www.harrow.gov.uk/planningsearch/lg/plansearch.page,Bespoke
+Havering,London,http://development.havering.gov.uk/OcellaWeb/planningSearch,OcellaWeb
+Hillingdon,London,http://planning.hillingdon.gov.uk/OcellaWeb/planningSearch,OcellaWeb
+Hounslow,London,https://planning2.hounslow.gov.uk/online-applications/search.do?action=advanced,Idox
+Islington,London,https://planning.islington.gov.uk/northgate/planningexplorer/generalsearch.aspx,Northgate
+Kensington and Chelsea,London,https://www.rbkc.gov.uk/planning/searches/default.aspx?adv=1#advancedSearch,Bespoke
+Kingston upon Thames,London,https://publicaccess.kingston.gov.uk/online-applications/search.do?action=advanced,Idox
+Lambeth,London,https://planning.lambeth.gov.uk/online-applications/search.do?action=advanced,Idox
+Lewisham,London,http://planning.lewisham.gov.uk/online-applications/search.do?action=advanced,Idox
+Merton,London,https://planning.merton.gov.uk/Northgate/PlanningExplorerAA/GeneralSearch.aspx,Northgate
+Newham,London,https://pa.newham.gov.uk/online-applications/search.do?action=advanced,Idox
+Redbridge,London,http://planning.redbridge.gov.uk/swiftlg/apas/run/wphappcriteria.display,Swift
+Richmond upon Thames,London,http://www2.richmond.gov.uk/PlanData2/Planning_Report.aspx,Bespoke
+Southwark,London,https://planning.southwark.gov.uk/online-applications/search.do?action=advanced,Idox
+Sutton,London,https://planningregister.sutton.gov.uk/online-applications/search.do?action=advanced,Idox
+Tower Hamlets,London,https://development.towerhamlets.gov.uk/online-applications/search.do?action=advanced,Idox
+Waltham Forest,London,http://planning.walthamforest.gov.uk/application-search,Bespoke
+Wandsworth,London,https://planning1.wandsworth.gov.uk/Northgate/PlanningExplorer/GeneralSearch.aspx,Northgate
+Westminster,London,http://idoxpa.westminster.gov.uk/online-applications/search.do?action=advanced,Idox
+London Legacy Development Corporation,London,http://planningregister.londonlegacy.co.uk/swift/apas/run/wphappcriteria.display,Swift
+Old Oak and Park Royal Development Corporation,London,http://planningregister.opdc.london.gov.uk/swift/apas/run/wphappcriteria.display,Swift
+Bath and North East Somerset,England - Unitary,https://www.bathnes.gov.uk/planning-applications,Bespoke
+Birmingham,England - Metropolitan,https://eplanning.birmingham.gov.uk/Northgate/PlanningExplorer/GeneralSearch.aspx,Northgate
+Blackburn with Darwen,England - Unitary,https://planning.blackburn.gov.uk/online-applications/search.do?action=advanced,Idox
+Blackpool,England - Unitary,https://idoxpa.blackpool.gov.uk/online-applications/search.do?action=advanced,Idox
+Bolton,England - Metropolitan,https://www.planningpa.bolton.gov.uk/online-applications-17/search.do?action=advanced,Idox
+Bournemouth Christchurch and Poole,England - Unitary,https://www.bcpcouncil.gov.uk/planning,Bespoke
+Bradford,England - Metropolitan,https://planning.bradford.gov.uk/online-applications/search.do?action=advanced,Idox
+Brighton and Hove,England - Unitary,https://planningapps.brighton-hove.gov.uk/online-applications/search.do?action=advanced,Idox
+Bristol,England - Unitary,https://planningonline.bristol.gov.uk/online-applications/search.do?action=advanced,Idox
+Bury,England - Metropolitan,https://planning.bury.gov.uk/online-applications/search.do?action=advanced,Idox
+Calderdale,England - Metropolitan,https://portal.calderdale.gov.uk/online-applications/search.do?action=advanced,Idox
+Cheshire East,England - Unitary,https://planning.cheshireeast.gov.uk/online-applications/search.do?action=advanced,Idox
+Cheshire West and Chester,England - Unitary,https://pa.cheshirewestandchester.gov.uk/online-applications/search.do?action=advanced,Idox
+Coventry,England - Metropolitan,https://planandregulatory.coventry.gov.uk/planning/index.html,Bespoke
+Darlington,England - Unitary,https://publicaccess.darlington.gov.uk/online-applications/search.do?action=advanced,Idox
+Doncaster,England - Metropolitan,https://planning.doncaster.gov.uk/online-applications/search.do?action=advanced,Idox
+County Durham,England - Unitary,https://publicaccess.durham.gov.uk/online-applications/search.do?action=advanced,Idox
+East Riding of Yorkshire,England - Unitary,https://newplanningaccess.eastriding.gov.uk/newplanningaccess/search.do?action=advanced,Idox
+Gateshead,England - Metropolitan,https://public.gateshead.gov.uk/online-applications/search.do?action=advanced,Idox
+Halton,England - Unitary,https://webapp.halton.gov.uk/planningapps/,Bespoke
+Hull,England - Unitary,https://www.hullcc.gov.uk/padcbc/publicaccess-live/search.do?action=advanced,Idox
+Isle of Wight,England - Unitary,https://publicaccess.iow.gov.uk/online-applications/search.do?action=advanced,Idox
+Knowsley,England - Metropolitan,https://planapp.knowsley.gov.uk/online-applications/search.do?action=advanced,Idox
+Leeds,England - Metropolitan,https://publicaccess.leeds.gov.uk/online-applications/search.do?action=advanced,Idox
+Leicester,England - Unitary,https://planning.leicester.gov.uk/,Bespoke
+Liverpool,England - Metropolitan,http://northgate.liverpool.gov.uk/PlanningExplorer17/GeneralSearch.aspx,Northgate
+Manchester,England - Metropolitan,https://pa.manchester.gov.uk/online-applications/search.do?action=advanced,Idox
+Middlesbrough,England - Unitary,https://publicaccess.middlesbrough.gov.uk/online-applications/search.do?action=advanced,Idox
+Milton Keynes,England - Unitary,https://publicaccess2.milton-keynes.gov.uk/online-applications/search.do?action=advanced,Idox
+Newcastle upon Tyne,England - Metropolitan,https://publicaccessapplications.newcastle.gov.uk/online-applications/search.do?action=advanced,Idox
+North Somerset,England - Unitary,https://planning.n-somerset.gov.uk/online-applications/search.do?action=advanced,Idox
+North Tyneside,England - Metropolitan,https://idoxpublicaccess.northtyneside.gov.uk/online-applications/search.do?action=advanced,Idox
+Northumberland,England - Unitary,https://publicaccess.northumberland.gov.uk/online-applications/search.do?action=advanced,Idox
+Nottingham,England - Unitary,http://publicaccess.nottinghamcity.gov.uk/online-applications/search.do?action=advanced,Idox
+Oldham,England - Metropolitan,http://planningpa.oldham.gov.uk/online-applications/search.do?action=advanced,Idox
+Peterborough,England - Unitary,https://planpa.peterborough.gov.uk/online-applications/search.do?action=advanced,Idox
+Plymouth,England - Unitary,https://planning.plymouth.gov.uk/online-applications/search.do?action=advanced,Idox
+Portsmouth,England - Unitary,http://publicaccess.portsmouth.gov.uk/online-applications/search.do?action=advanced,Idox
+Redcar and Cleveland,England - Unitary,https://planning.redcar-cleveland.gov.uk/online-applications/search.do?action=advanced,Idox
+Rochdale,England - Metropolitan,http://publicaccess.rochdale.gov.uk/online-applications/search.do?action=advanced,Idox
+Rotherham,England - Metropolitan,https://planning.rotherham.gov.uk/online-applications/search.do?action=advanced,Idox
+Rutland,England - Unitary,https://publicaccess.rutland.gov.uk/online-applications/search.do?action=advanced,Idox
+Salford,England - Metropolitan,http://publicaccess.salford.gov.uk/publicaccess/search.do?action=advanced,Idox
+Sefton,England - Metropolitan,https://pa.sefton.gov.uk/online-applications/search.do?action=advanced,Idox
+Sheffield,England - Metropolitan,https://planningapps.sheffield.gov.uk/online-applications/search.do?action=advanced,Idox
+Solihull,England - Metropolitan,https://publicaccess.solihull.gov.uk/online-applications/search.do?action=advanced,Idox
+Southampton,England - Unitary,https://planningpublicaccess.southampton.gov.uk/online-applications/search.do?action=advanced,Idox
+Southend-on-Sea,England - Unitary,https://publicaccess.southend.gov.uk/online-applications/search.do?action=advanced,Idox
+South Gloucestershire,England - Unitary,https://developments.southglos.gov.uk/online-applications/search.do?action=advanced,Idox
+South Tyneside,England - Metropolitan,http://planning.southtyneside.info/Northgate/PlanningExplorer/GeneralSearch.aspx,Northgate
+St Helens,England - Metropolitan,https://publicaccess.sthelens.gov.uk/online-applications/search.do?action=advanced,Idox
+Stockport,England - Metropolitan,http://planning.stockport.gov.uk/PlanningData-live/search.do?action=advanced,Idox
+Stockton-on-Tees,England - Unitary,https://www.developmentmanagement.stockton.gov.uk/online-applications/search.do?action=advanced,Idox
+Stoke-on-Trent,England - Unitary,https://planning.stoke.gov.uk/online-applications/search.do?action=advanced,Idox
+Sunderland,England - Metropolitan,https://www.sunderland.gov.uk/online-applications/search.do?action=advanced,Idox
+Swindon,England - Unitary,https://pa1.swindon.gov.uk/publicaccess/search.do?action=advanced,Idox
+Tameside,England - Metropolitan,https://public.tameside.gov.uk/plan/f422planapp.asp,Bespoke
+Thurrock,England - Unitary,https://regs.thurrock.gov.uk/online-applications/search.do?action=advanced,Idox
+Torbay,England - Unitary,https://www.torbay.gov.uk/newpublicaccess/search.do?action=advanced,Idox
+Trafford,England - Metropolitan,https://publicaccess.trafford.gov.uk/online-applications/search.do?action=advanced,Idox
+Wakefield,England - Metropolitan,https://planning.wakefield.gov.uk/online-applications/search.do?action=advanced,Idox
+Wigan,England - Metropolitan,https://apps.wigan.gov.uk/planapps/PlanAppsAppSearch.asp,Bespoke
+Wirral,England - Metropolitan,https://planning.wirral.gov.uk/online-applications/search.do?action=advanced,Idox
+Wolverhampton,England - Metropolitan,http://planningonline.wolverhampton.gov.uk/online-applications/search.do?action=advanced,Idox
+York,England - Unitary,https://planningaccess.york.gov.uk/online-applications/search.do?action=advanced,Idox
+Adur and Worthing,England - District,https://planning.adur-worthing.gov.uk/online-applications/search.do?action=advanced,Idox
+Amber Valley,England - District,https://www.ambervalley.gov.uk/environment-and-planning/planning/development-management/planning-applications/view-a-planning-application.aspx,Bespoke
+Ashford,England - District,http://planning.ashford.gov.uk/planning/Default.aspx?new=true,Bespoke
+Aylesbury Vale,England - District,https://publicaccess.aylesburyvaledc.gov.uk/online-applications/search.do?action=advanced,Idox
+Babergh and Mid Suffolk,England - District,https://planning.baberghmidsuffolk.gov.uk/online-applications/search.do?action=advanced,Idox
+Basildon,England - District,https://planning.basildon.gov.uk/online-applications/search.do?action=advanced,Idox
+Basingstoke and Deane,England - District,https://planning.basingstoke.gov.uk/online-applications/search.do?action=advanced,Idox
+Bassetlaw,England - District,https://publicaccess.bassetlaw.gov.uk/online-applications/search.do?action=advanced,Idox
+Bedford,England - Unitary,http://www.publicaccess.bedford.gov.uk/online-applications/search.do?action=advanced,Idox
+Blaby,England - District,https://www.blaby.gov.uk/planning-and-building/planning-applications/search-for-applications/,Bespoke
+Bolsover,England - District,https://planning.bolsover.gov.uk/online-applications/search.do?action=advanced,Idox
+Boston,England - District,https://planning.boston.gov.uk/online-applications/search.do?action=advanced,Idox
+Bracknell Forest,England - Unitary,https://planapp.bracknell-forest.gov.uk/online-applications/search.do?action=advanced,Idox
+Braintree,England - District,https://publicaccess.braintree.gov.uk/online-applications/search.do?action=advanced,Idox
+Breckland,England - District,https://planning.breckland.gov.uk/online-applications/search.do?action=advanced,Idox
+Brentwood,England - District,https://publicaccess.brentwood.gov.uk/online-applications/search.do?action=advanced,Idox
+Broxtowe,England - District,https://planning.broxtowe.gov.uk/online-applications/search.do?action=advanced,Idox
+Broxbourne,England - District,https://planning.broxbourne.gov.uk/online-applications/search.do?action=advanced,Idox
+Buckinghamshire,England - Unitary,https://publicaccess.buckinghamshire.gov.uk/online-applications/search.do?action=advanced,Idox
+Canterbury,England - District,https://publicaccess.canterbury.gov.uk/online-applications/search.do?action=advanced,Idox
+Carlisle,England - District,https://publicaccess.carlisle.gov.uk/online-applications/search.do?action=advanced,Idox
+Castle Point,England - District,https://publicaccess.castlepoint.gov.uk/online-applications/search.do?action=advanced,Idox
+Chelmsford,England - District,https://planning.chelmsford.gov.uk/online-applications/search.do?action=advanced,Idox
+Cheltenham,England - District,https://publicaccess.cheltenham.gov.uk/online-applications/search.do?action=advanced,Idox
+Cherwell,England - District,https://planningregister.cherwell.gov.uk/,Bespoke
+Chichester,England - District,https://publicaccess.chichester.gov.uk/online-applications/search.do?action=advanced,Idox
+Chorley,England - District,https://planning.chorley.gov.uk/online-applications/search.do?action=advanced,Idox
+Colchester,England - District,https://www.colchester.gov.uk/planning-search/,Bespoke
+Cornwall,England - Unitary,http://planning.cornwall.gov.uk/online-applications/search.do?action=advanced,Idox
+Craven,England - District,https://publicaccess.cravendc.gov.uk/online-applications/search.do?action=advanced,Idox
+Crawley,England - District,https://planningregister.crawley.gov.uk/online-applications/search.do?action=advanced,Idox
+Cumberland,England - Unitary,https://www.cumberland.gov.uk/planning-and-building-control/search-planning-applications,Bespoke
+Dartford,England - District,https://publicaccess.dartford.gov.uk/online-applications/search.do?action=advanced,Idox
+Derbyshire Dales,England - District,https://planning.derbyshiredales.gov.uk/online-applications/search.do?action=advanced,Idox
+Dover,England - District,https://planning.dover.gov.uk/online-applications/search.do?action=advanced,Idox
+East Devon,England - District,https://planningapps.eastdevon.gov.uk/online-applications/search.do?action=advanced,Idox
+East Hertfordshire,England - District,https://www.eastherts.gov.uk/planning-and-building/object-comment-or-view-planning-application-or-decision,Bespoke
+East Lindsey,England - District,https://www.e-lindsey.gov.uk/article/6075/Search-View-and-Comment-on-Applications,Bespoke
+Eastleigh,England - District,https://planning.eastleigh.gov.uk/online-applications/search.do?action=advanced,Idox
+Epsom and Ewell,England - District,http://eplanning.epsom-ewell.gov.uk/online-applications/search.do?action=advanced,Idox
+Essex County Council,England - County,https://planning.essex.gov.uk/online-applications/search.do?action=advanced,Idox
+Exeter,England - District,https://publicaccess.exeter.gov.uk/online-applications/search.do?action=advanced,Idox
+Forest of Dean,England - District,https://publicaccess.fdean.gov.uk/online-applications/search.do?action=advanced,Idox
+Great Yarmouth,England - District,https://planning.great-yarmouth.gov.uk/online-applications/search.do?action=advanced,Idox
+Hambleton,England - District,https://planning.hambleton.gov.uk/online-applications/search.do?action=advanced,Idox
+Harlow,England - District,https://www.harlow.gov.uk/planning-and-building-control/planning-permission/search-and-comment-planning-applications,Bespoke
+Hart,England - District,https://publicaccess.hart.gov.uk/online-applications/search.do?action=advanced,Idox
+Hertfordshire County Council,England - County,https://planning.hertfordshire.gov.uk/,Bespoke
+Hertsmere,England - District,https://www.hertsmere.gov.uk/planning-building-control/planning-applications/search-and-comment-on-planning-applications,Bespoke
+High Peak,England - District,https://planning.highpeak.gov.uk/online-applications/search.do?action=advanced,Idox
+Huntingdonshire,England - District,https://publicaccess.huntingdonshire.gov.uk/online-applications/search.do?action=advanced,Idox
+Hyndburn,England - District,https://planning.hyndburnbc.gov.uk/online-applications/search.do?action=advanced,Idox
+Lancashire County Council,England - County,https://planningregister.lancashire.gov.uk/online-applications/search.do?action=advanced,Idox
+Lichfield,England - District,https://planning.lichfielddc.gov.uk/online-applications/search.do?action=advanced,Idox
+Luton,England - Unitary,https://planning.luton.gov.uk/online-applications/search.do?action=advanced,Idox
+Maldon,England - District,https://publicaccess.maldon.gov.uk/online-applications/search.do?action=advanced,Idox
+Mansfield,England - District,https://planning.mansfield.gov.uk/online-applications/search.do?action=advanced,Idox
+Melton,England - District,https://publicaccess.melton.gov.uk/online-applications/search.do?action=advanced,Idox
+Mendip,England - District,https://publicaccess.mendip.gov.uk/online-applications/search.do?action=advanced,Idox
+Mid Devon,England - District,https://planning.middevon.gov.uk/online-applications/search.do?action=advanced,Idox
+Newark and Sherwood,England - District,https://planning.newark-sherwooddc.gov.uk/online-applications/search.do?action=advanced,Idox
+Newcastle-under-Lyme,England - District,https://publicaccess.newcastle-staffs.gov.uk/online-applications/search.do?action=advanced,Idox
+North Devon,England - District,https://planning.northdevon.gov.uk/online-applications/search.do?action=advanced,Idox
+North East Derbyshire,England - District,https://planapps-online.ne-derbyshire.gov.uk/online-applications/search.do?action=advanced,Idox
+North East Lincolnshire,England - Unitary,https://planninganddevelopment.nelincs.gov.uk/online-applications/search.do?action=advanced,Idox
+North Hertfordshire,England - District,https://www.north-herts.gov.uk/planning,Bespoke
+North Kesteven,England - District,https://planningonline.n-kesteven.gov.uk/online-applications/search.do?action=advanced,Idox
+North Lincolnshire,England - Unitary,https://apps.northlincs.gov.uk/,Bespoke
+North Norfolk,England - District,https://planning.northnorfolk.org/online-applications/search.do?action=advanced,Idox
+North Warwickshire,England - District,https://planning.northwarks.gov.uk/online-applications/search.do?action=advanced,Idox
+North Yorkshire,England - Unitary,https://www.northyorks.gov.uk/planning,Bespoke
+Norwich,England - District,https://planning.norwich.gov.uk/online-applications/search.do?action=advanced,Idox
+Oxfordshire County Council,England - County,https://myeplanning.oxfordshire.gov.uk/swift/apas/run/wphappcriteria.display,Swift
+Pendle,England - District,https://publicaccess.pendle.gov.uk/online-applications/search.do?action=advanced,Idox
+Reigate and Banstead,England - District,https://planning.reigate-banstead.gov.uk/online-applications/search.do?action=advanced,Idox
+Rugby,England - District,https://planningportal.rugby.gov.uk/online-applications/search.do?action=advanced,Idox
+Runnymede,England - District,https://planning.runnymede.gov.uk/online-applications/search.do?action=advanced,Idox
+Ryedale,England - District,https://planningregister.ryedale.gov.uk/online-applications/search.do?action=advanced,Idox
+Sevenoaks,England - District,https://planningconsult.sevenoaks.gov.uk/online-applications/search.do?action=advanced,Idox
+South Derbyshire,England - District,https://planning.south-derbys.gov.uk/online-applications/search.do?action=advanced,Idox
+South Downs National Park,England - National Park,https://planningpublicaccess.southdowns.gov.uk/online-applications/search.do?action=advanced,Idox
+South Holland,England - District,https://planning.sholland.gov.uk/online-applications/search.do?action=advanced,Idox
+Staffordshire Moorlands,England - District,https://publicaccess.staffsmoorlands.gov.uk/online-applications/search.do?action=advanced,Idox
+Stroud,England - District,https://publicaccess.stroud.gov.uk/online-applications/search.do?action=advanced,Idox
+Surrey Heath,England - District,https://isharemaps.surreyheath.gov.uk/planning,Bespoke
+Tamworth,England - District,https://planning.tamworth.gov.uk/online-applications/search.do?action=advanced,Idox
+Tandridge,England - District,https://planningsearch.tandridge.gov.uk/online-applications/search.do?action=advanced,Idox
+Telford and Wrekin,England - Unitary,https://planning.telford.gov.uk/online-applications/search.do?action=advanced,Idox
+Tendring,England - District,https://idox.tendringdc.gov.uk/online-applications/search.do?action=advanced,Idox
+Tewkesbury,England - District,https://publicaccess.tewkesbury.gov.uk/online-applications/search.do?action=advanced,Idox
+Torridge,England - District,https://publicaccess.torridge.gov.uk/online-applications/search.do?action=advanced,Idox
+Warrington,England - Unitary,https://planning.warrington.gov.uk/online-applications/search.do?action=advanced,Idox
+Warwickshire County Council,England - County,http://planning.warwickshire.gov.uk/swiftlg/apas/run/wphappcriteria.display,Swift
+Waverley,England - District,https://planning360.waverley.gov.uk/online-applications/search.do?action=advanced,Idox
+Wealden,England - District,https://planning.wealden.gov.uk/online-applications/search.do?action=advanced,Idox
+Welwyn Hatfield,England - District,https://planning.welhat.gov.uk/online-applications/search.do?action=advanced,Idox
+West Berkshire,England - Unitary,https://publicaccess.westberks.gov.uk/online-applications/search.do?action=advanced,Idox
+West Devon,England - District,https://planningportal.westdevon.gov.uk/online-applications/search.do?action=advanced,Idox
+West Lindsey,England - District,https://planning.west-lindsey.gov.uk/online-applications/search.do?action=advanced,Idox
+West Oxfordshire,England - District,https://publicaccess.westoxon.gov.uk/online-applications/search.do?action=advanced,Idox
+Wiltshire,England - Unitary,https://planning.wiltshire.gov.uk/online-applications/search.do?action=advanced,Idox
+Winchester,England - District,https://planningapps.winchester.gov.uk/online-applications/search.do?action=advanced,Idox
+Windsor and Maidenhead,England - Unitary,http://publicaccess.rbwm.gov.uk/online-applications/search.do?action=advanced,Idox
+Wokingham,England - Unitary,https://planning.wokingham.gov.uk/online-applications/search.do?action=advanced,Idox
+Worcester,England - District,https://planning.worcester.gov.uk/online-applications/search.do?action=advanced,Idox
+Worcestershire County Council,England - County,https://planning.worcestershire.gov.uk/online-applications/search.do?action=advanced,Idox
+Bridgend,Wales,https://planning.bridgend.gov.uk/online-applications/search.do?action=advanced,Idox
+Caerphilly,Wales,https://publicaccess.caerphilly.gov.uk/online-applications/search.do?action=advanced,Idox
+Cardiff,Wales,https://planningonline.cardiff.gov.uk/online-applications/search.do?action=advanced,Idox
+Carmarthenshire,Wales,https://carmarthenshire.my.site.com/en/s/,Bespoke
+Ceredigion,Wales,https://forms.ceredigion.gov.uk/ebase/DESH_PLANNING_APPS.eb,Bespoke
+Conwy,Wales,https://npe.conwy.gov.uk/Northgate/EnglishPlanningExplorer/generalsearch.aspx,Northgate
+Denbighshire,Wales,https://planning.denbighshire.gov.uk/online-applications/search.do?action=advanced,Idox
+Eryri (Snowdonia) National Park,Wales,https://planning.eryri.gov.wales/planning-permission/search-planning-applications/,Bespoke
+Flintshire,Wales,https://planning.agileapplications.co.uk/flintshire/search-applications/,Agile
+Gwynedd,Wales,https://www.gwynedd.llyw.cymru/en/Residents/Planning-and-building-control/Planning/View-planning-applications-Track-and-Trace.aspx,Bespoke
+Isle of Anglesey,Wales,https://www.anglesey.gov.wales/en/Residents/Planning-building-control-and-conservation/Planning/View-planning-and-building-control-applications.aspx,Bespoke
+Merthyr Tydfil,Wales,https://publicaccess.merthyr.gov.uk/online-applications/search.do?action=advanced,Idox
+Monmouthshire,Wales,https://www.monmouthshire.gov.uk/view-planning-applications/,Bespoke
+Neath Port Talbot,Wales,https://www.npt.gov.uk/planning-and-building-control/planning-applications/view-planning-applications/,Bespoke
+Newport,Wales,https://planning.newport.gov.uk/online-applications/search.do?action=advanced,Idox
+Pembrokeshire,Wales,http://planning.pembrokeshire.gov.uk/swiftlg/apas/run/wphappcriteria.display,Swift
+Pembrokeshire Coast National Park,Wales,https://www.pembrokeshirecoast.wales/planning/search-planning-applications/,Bespoke
+Powys,Wales,https://planning.powys.gov.uk/online-applications/search.do?action=advanced,Idox
+Rhondda Cynon Taf,Wales,https://planning.rctcbc.gov.uk/online-applications/search.do?action=advanced,Idox
+Swansea,Wales,https://planningapps.swansea.gov.uk/online-applications/search.do?action=advanced,Idox
+Torfaen,Wales,https://planningonline.torfaen.gov.uk/online-applications/search.do?action=advanced,Idox
+Vale of Glamorgan,Wales,https://vogonline.planning-register.co.uk/Search/Planning/Advanced,Bespoke
+Wrexham,Wales,https://planning.wrexham.gov.uk/online-applications/search.do?action=advanced,Idox
+Aberdeen City,Scotland,https://publicaccess.aberdeencity.gov.uk/online-applications/search.do?action=advanced,Idox
+Aberdeenshire,Scotland,https://upa.aberdeenshire.gov.uk/online-applications/search.do?action=advanced,Idox
+Angus,Scotland,https://planning.angus.gov.uk/online-applications/search.do?action=advanced,Idox
+Argyll and Bute,Scotland,https://publicaccess.argyll-bute.gov.uk/online-applications/search.do?action=advanced,Idox
+Clackmannanshire,Scotland,https://publicaccess.clacks.gov.uk/publicaccess/search.do?action=advanced&searchType=Application,Idox
+Dundee City,Scotland,https://idoxwam.dundeecity.gov.uk/idoxpa-web/,Idox
+East Ayrshire,Scotland,https://eplanning.east-ayrshire.gov.uk/online/search.do?action=advanced,Idox
+East Lothian,Scotland,https://www.eastlothian.gov.uk/info/210547/planning_and_building_standards/12214/search_for_planning_applications,Bespoke
+East Renfrewshire,Scotland,https://eastrenfrewshire.gov.uk/search-planning-applications,Bespoke
+Edinburgh,Scotland,https://citydev-portal.edinburgh.gov.uk/idoxpa-web/search.do?action=advanced,Idox
+Falkirk,Scotland,https://edevelopment.falkirk.gov.uk/online/search.do?action=simple&searchType=Application,Idox
+Fife,Scotland,https://planning.fife.gov.uk/online/search.do?action=advanced,Idox
+Glasgow,Scotland,https://publicaccess.glasgow.gov.uk/online-applications/search.do?action=advanced,Idox
+Highland,Scotland,https://www.highland.gov.uk/planning/view-comment-planning-applications,Bespoke
+Inverclyde,Scotland,https://planning.inverclyde.gov.uk/Online/search.do?action=advanced,Idox
+Midlothian,Scotland,https://planning-applications.midlothian.gov.uk/OnlinePlanning/search.do?action=advanced,Idox
+Moray,Scotland,https://publicaccess.moray.gov.uk/eplanning/,Idox
+North Ayrshire,Scotland,https://www.eplanning.north-ayrshire.gov.uk/OnlinePlanning/search.do?action=advanced,Idox
+North Lanarkshire,Scotland,https://www.northlanarkshire.gov.uk/planning-and-building/planning-applications/view-and-comment-on-planning-applications,Bespoke
+Perth and Kinross,Scotland,https://planningapps.pkc.gov.uk/online-applications/search.do?action=advanced,Idox
+Renfrewshire,Scotland,https://pl-bs.renfrewshire.gov.uk/online-applications/search.do?action=simple&searchType=Application,Idox
+Scottish Borders,Scotland,https://eplanning.scotborders.gov.uk/online-applications/search.do?action=advanced,Idox
+South Ayrshire,Scotland,https://www.south-ayrshire.gov.uk/article/27665/Search-planning-applications,Bespoke
+South Lanarkshire,Scotland,https://publicaccess.southlanarkshire.gov.uk/online-applications/search.do?action=advanced,Idox
+Stirling,Scotland,https://pabs.stirling.gov.uk/online-applications/search.do?action=advanced,Idox
+West Lothian,Scotland,https://planning.westlothian.gov.uk/publicaccess/,Idox
+Northern Ireland (all councils),Northern Ireland,https://planningregister.planningsystemni.gov.uk/advanced-search,NI Planning Portal
